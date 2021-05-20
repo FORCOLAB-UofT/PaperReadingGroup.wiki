@@ -15,10 +15,14 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### May 30, 2021
+Heaton, Dustin, and Jeffrey C. Carver. [Claims about the use of software engineering practices in science: A systematic literature review.](https://www.sciencedirect.com/science/article/abs/pii/S0950584915001342?via%3Dihub) Information and Software Technology 67 (2015): 207-219.  <strong>Moderator: Sophie Kim</strong>
+
 ### May 17, 2021
 García, S., Strüber, D., Brugali, D., Berger, T. and Pelliccione, P., 2020, November. [Robotics software engineering: A perspective from the service robotics domain](https://dl.acm.org/doi/pdf/10.1145/3368089.3409743?casa_token=Q-vo0usYadEAAAAA:ygcwlp880H3Pkm3UMWxJILTtElayVwEN0MZKNfgtYUVZ7sBddjujY8Sw6KzcsZldYieO6d5lGojf). In Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (pp. 593-604).  (ESEF/FSE 2020). <strong>Moderator: Jiayi Sun</strong>
 
 ### May 10, 2021
 Weinman, Nathaniel, Titus Barik, Steven M. Drucker, and Rob DeLine. [Fork It: Supporting Stateful Alternatives in Computational Notebooks.](http://people.eecs.berkeley.edu/~nathaniel_weinman/assets/fork_it.pdf) (CHI2021). <strong>Moderator: Shurui Zhou</strong>
+
 
 
