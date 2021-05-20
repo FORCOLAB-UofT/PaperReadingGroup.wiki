@@ -15,7 +15,7 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
-### May 30, 2021
+### May 31, 2021
 Heaton, Dustin, and Jeffrey C. Carver. [Claims about the use of software engineering practices in science: A systematic literature review.](https://www.sciencedirect.com/science/article/abs/pii/S0950584915001342?via%3Dihub) Information and Software Technology 67 (2015): 207-219.  <strong>Moderator: Sophie Kim</strong>
 
 ### May 17, 2021
