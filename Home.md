@@ -15,6 +15,11 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### June 7, 2021
+Hepworth, Ammon I., et al. [Automated conflict avoidance in multi-user CAD](http://www.cad-journal.net/files/vol_11/CAD_11(2)_2014_141-152.pdf). Computer-Aided Design and Applications 11.2 (2014): 141-152. <strong>Moderator: Jasmine Zhang</strong> 
+
+
+
 ### May 31, 2021
 Heaton, Dustin, and Jeffrey C. Carver. [Claims about the use of software engineering practices in science: A systematic literature review.](https://www.sciencedirect.com/science/article/abs/pii/S0950584915001342?via%3Dihub) Information and Software Technology 67 (2015): 207-219.  <strong>Moderator: Sophie Kim</strong>
 
