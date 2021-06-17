@@ -15,6 +15,13 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### June 21, 2021
+Kim, Youngtaek, et al. [Githru: Visual Analytics for Understanding Software Development History Through Git Metadata Analysis](https://arxiv.org/pdf/2009.03115.pdf). arXiv preprint arXiv:2009.03115 (2020).<strong>Moderator: Vicky Xu</strong> 
+
+### June 14, 2021
+Li, Jian, et al. [Software defect prediction via convolutional neural network](https://ieeexplore.ieee.org/document/8009936). 2017 IEEE International Conference on Software Quality, Reliability and Security (QRS). IEEE, 2017.<strong>Moderator: Willis Guo</strong> 
+
+
 ### June 7, 2021
 Hepworth, Ammon I., et al. [Automated conflict avoidance in multi-user CAD](http://www.cad-journal.net/files/vol_11/CAD_11(2)_2014_141-152.pdf). Computer-Aided Design and Applications 11.2 (2014): 141-152. <strong>Moderator: Jasmine Zhang</strong> 
 
