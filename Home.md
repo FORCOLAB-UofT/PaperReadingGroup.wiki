@@ -15,6 +15,13 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### July 5, 2021
+Saini, Vaibhav, et al. [Oreo: Detection of clones in the twilight zone.](https://arxiv.org/pdf/1806.05837.pdf) Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2018. <strong>Moderator: Hamza Dugmag</strong>
+
+### June 28, 2021
+Chattopadhyay, Souti, et al. [What's Wrong with Computational Notebooks? Pain Points, Needs, and Design Opportunities.](https://www.microsoft.com/en-us/research/uploads/prod/2020/03/chi20c-sub8173-cam-i16.pdf) Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems. 2020. <strong>Moderator: Jimmy Yang</strong>
+
+
 ### June 21, 2021
 Kim, Youngtaek, et al. [Githru: Visual Analytics for Understanding Software Development History Through Git Metadata Analysis](https://arxiv.org/pdf/2009.03115.pdf). arXiv preprint arXiv:2009.03115 (2020).<strong>Moderator: Vicky Xu</strong> 
 
