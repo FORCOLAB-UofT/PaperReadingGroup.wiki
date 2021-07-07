@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### July 12, 2021
+Lisha Li, Zhilei Ren, Xiaochen Li, Weiqin Zou, and He Jiang. 2018. [How are Issue Units Linked? Empirical Study on the Linking Behavior in GitHub](https://ieeexplore-ieee-org.myaccess.library.utoronto.ca/stamp/stamp.jsp?tp=&arnumber=8719531&tag=1). In Proceedings of the 25th Asia-Pacific Software Engineering Conference. <strong>Moderator: Nilofer Hyder</strong>
+
 ### July 5, 2021
 Saini, Vaibhav, et al. [Oreo: Detection of clones in the twilight zone.](https://arxiv.org/pdf/1806.05837.pdf) Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2018. <strong>Moderator: Hamza Dugmag</strong>
 
