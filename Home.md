@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### July 19, 2021
+Biazzini, Marco, and Benoit Baudry. [May the fork be with you: novel metrics to analyze collaboration on GitHub](https://dl-acm-org.myaccess.library.utoronto.ca/doi/pdf/10.1145/2593868.2593875). Proceedings of the 5th international workshop on emerging trends in software metrics. 2014.<strong>Moderator: Linhao Liu</strong>
+
+
 ### July 12, 2021
 Lisha Li, Zhilei Ren, Xiaochen Li, Weiqin Zou, and He Jiang. 2018. [How are Issue Units Linked? Empirical Study on the Linking Behavior in GitHub](https://ieeexplore-ieee-org.myaccess.library.utoronto.ca/stamp/stamp.jsp?tp=&arnumber=8719531&tag=1). In Proceedings of the 25th Asia-Pacific Software Engineering Conference. <strong>Moderator: Nilofer Hyder</strong>
 
