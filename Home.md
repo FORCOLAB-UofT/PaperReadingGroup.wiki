@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Aug 9, 2021
+Zhang, Jie M., and Mark Harman. ["Ignorance and Prejudice” in Software Fairness.](https://discovery.ucl.ac.uk/id/eprint/10123814/1/ICSE2021__Ignorance_Prejudice%20%285%29.pdf) 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE). IEEE, 2021.<strong>Moderator: Shurui Zhou</strong>
+
+
 ### July 26, 2021
 Rath, Michael, et al. [Traceability in the wild: automatically augmenting incomplete trace links](https://dl-acm-org.myaccess.library.utoronto.ca/doi/pdf/10.1145/3180155.3180207). Proceedings of the 40th International Conference on Software Engineering. 2018. <strong>Moderator: Zihan Chen</strong>
 
