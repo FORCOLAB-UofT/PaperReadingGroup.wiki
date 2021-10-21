@@ -15,6 +15,13 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+
+### Oct 25, 2021
+Pornprasit, C., Tantithamthavorn, C., Jiarpakdee, J., Fu, M., & Thongtanunam, P. [PyExplainer: Explaining the Predictions of Just-In-Time Defect Models](https://www.researchgate.net/profile/Chakkrit-Tantithamthavorn/publication/354326426_PyExplainer_Explaining_the_Predictions_of_Just-In-Time_Defect_Models/links/613160f62b40ec7d8bdf8160/PyExplainer-Explaining-the-Predictions-of-Just-In-Time-Defect-Models.pdf). ASE2021 <strong>Moderator: Enmeng Liu</strong>
+
+### Oct 18, 2021
+Wang et al. [Human-AI Collaboration in Data Science: Exploring Data Scientists' Perceptions of Automated AI.](https://www.researchgate.net/profile/Michael-Muller-12/publication/335703274_Human-AI_Collaboration_in_Data_Science_Exploring_Data_Scientists%27_Perceptions_of_Automated_AI/links/5d76a0294585151ee4ab0338/Human-AI-Collaboration-in-Data-Science-Exploring-Data-Scientists-Perceptions-of-Automated-AI.pdf) Proceedings of the ACM on Human-Computer Interaction 3, no. CSCW (2019): 1-24. <strong>Moderator: Shurui Zhou</strong>
+
 ### Aug 9, 2021
 Zhang, Jie M., and Mark Harman. ["Ignorance and Prejudice” in Software Fairness.](https://discovery.ucl.ac.uk/id/eprint/10123814/1/ICSE2021__Ignorance_Prejudice%20%285%29.pdf) 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE). IEEE, 2021.<strong>Moderator: Shurui Zhou</strong>
 
