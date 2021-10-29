@@ -15,6 +15,8 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Nov 1, 2021
+Zhou, J., Pacheco, M., Wan, Z., Xia, X., Lo, D., Wang, Y., & Hassan, A. E. [Finding A Needle in a Haystack: Automated Mining of Silent Vulnerability Fixes](https://xin-xia.github.io/publication/ase211.pdf). ASE'2021. <strong>Moderator: Jiayi Sun</strong>
 
 ### Oct 25, 2021
 Pornprasit, C., Tantithamthavorn, C., Jiarpakdee, J., Fu, M., & Thongtanunam, P. [PyExplainer: Explaining the Predictions of Just-In-Time Defect Models](https://www.researchgate.net/profile/Chakkrit-Tantithamthavorn/publication/354326426_PyExplainer_Explaining_the_Predictions_of_Just-In-Time_Defect_Models/links/613160f62b40ec7d8bdf8160/PyExplainer-Explaining-the-Predictions-of-Just-In-Time-Defect-Models.pdf). ASE2021 <strong>Moderator: Enmeng Liu</strong>
