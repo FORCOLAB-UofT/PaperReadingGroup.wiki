@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Nov 15, 2021
+Zhao, Liping, et al. "[Natural Language Processing for Requirements Engineering: A Systematic Mapping Study](https://dl.acm.org/doi/pdf/10.1145/3444689?casa_token=TBPaFq0VEDAAAAAA:ZVeu9fLIiMqIbSgcDKDJFXHgVKzDJQc0AQ9DnRAzoxfhXfmnyr4kMO0PfSqlWdvr-1cXHFahJm4)." ACM Computing Surveys (CSUR) 54.3 (2021): 1-41. <strong>Moderator: Shurui Zhou</strong>
+
 ### Nov 1, 2021
 Zhou, J., Pacheco, M., Wan, Z., Xia, X., Lo, D., Wang, Y., & Hassan, A. E. [Finding A Needle in a Haystack: Automated Mining of Silent Vulnerability Fixes](https://xin-xia.github.io/publication/ase211.pdf). ASE'2021. <strong>Moderator: Jiayi Sun</strong>
 
