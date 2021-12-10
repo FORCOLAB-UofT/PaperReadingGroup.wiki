@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Dec 13, 2021
+Arvanitou, Elvira-Maria, et al. [Software engineering practices for scientific software development: A systematic mapping study.](https://www.sciencedirect.com/science/article/abs/pii/S0164121220302387?casa_token=G_qrysN-zgsAAAAA:3N7fN1plD-WwuXVtGH83I8WaSbcAtpxD9T-7FDDzg7cMtsix3_UbVF1tTP6r1ytCQbb3HUA5ZA) Journal of Systems and Software 172 (2021): 110848. <strong>Moderator: Jiayi Sun</strong>
+
+
 ### Dec 6, 2021
 Liao, Q. Vera, Daniel Gruen, and Sarah Miller. [Questioning the AI: informing design practices for explainable AI user experiences.](https://dl.acm.org/doi/pdf/10.1145/3313831.3376590) Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems. 2020. <strong>Moderator: Enmeng Liu</strong>
 
