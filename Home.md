@@ -15,6 +15,11 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Dec 20, 2021
+Kenneth Holstein, Jennifer Wortman Vaughan, Hal Daumé III, Miro Dudik, and Hanna Wallach. 2019. [Improving fairness in machine learning systems: What do industry practitioners need?](https://dl.acm.org/doi/pdf/10.1145/3290605.3300830?casa_token=_za1ECbs26MAAAAA:P3tS6GbNHC3zV3fRb0Hdl7ZfBLgSPsfNV0rLdSIkJCCP_iGbK8AMH0DxI0DDYGJmTEKv6qX-c9-2A) In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems. ACM, 600.<strong>Moderator: Shurui Zhou</strong>
+
+
+
 ### Dec 13, 2021
 Arvanitou, Elvira-Maria, et al. [Software engineering practices for scientific software development: A systematic mapping study.](https://www.sciencedirect.com/science/article/abs/pii/S0164121220302387?casa_token=G_qrysN-zgsAAAAA:3N7fN1plD-WwuXVtGH83I8WaSbcAtpxD9T-7FDDzg7cMtsix3_UbVF1tTP6r1ytCQbb3HUA5ZA) Journal of Systems and Software 172 (2021): 110848. <strong>Moderator: Jiayi Sun</strong>
 
