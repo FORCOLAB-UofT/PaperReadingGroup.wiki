@@ -15,7 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
-### Dec 20, 2021
+### Jan 21, 2022
+Wu, Huayao, et al. [Identifying Key Features from App User Reviews.](https://gist.nju.edu.cn/papers/icse2021.pdf) 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE). IEEE, 2021.<strong>Moderator: Enmeng Liu</strong>
+
+### Jan 14, 2022
 Kenneth Holstein, Jennifer Wortman Vaughan, Hal Daumé III, Miro Dudik, and Hanna Wallach. 2019. [Improving fairness in machine learning systems: What do industry practitioners need?](https://dl.acm.org/doi/pdf/10.1145/3290605.3300830?casa_token=_za1ECbs26MAAAAA:P3tS6GbNHC3zV3fRb0Hdl7ZfBLgSPsfNV0rLdSIkJCCP_iGbK8AMH0DxI0DDYGJmTEKv6qX-c9-2A) In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems. ACM, 600.<strong>Moderator: Shurui Zhou</strong>
 
 
