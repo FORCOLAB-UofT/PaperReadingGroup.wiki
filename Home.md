@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Jan 28, 2022
+Sabottke, Carl, Octavian Suciu, and Tudor Dumitraș. [Vulnerability disclosure in the age of social media: Exploiting twitter for predicting real-world exploits](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-sabottke.pdf) 24th {USENIX} Security Symposium ({USENIX} Security 15). 2015. <strong>Moderator: Arjun Sridharkumar</strong>
+
+
 ### Jan 21, 2022
 Wu, Huayao, et al. [Identifying Key Features from App User Reviews.](https://gist.nju.edu.cn/papers/icse2021.pdf) 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE). IEEE, 2021.<strong>Moderator: Enmeng Liu</strong>
 
