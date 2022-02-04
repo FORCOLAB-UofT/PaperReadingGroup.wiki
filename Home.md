@@ -15,6 +15,8 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Feb 11, 2022
+
 ### Feb 4, 2022
 Ma, Wanwangying, et al. [How do developers fix cross-project correlated bugs? a case study on the github scientific python ecosystem](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7985678&casa_token=n9m9-PQZoZ0AAAAA:ebZoAS_KhYZd0_pTIwBJOzyMaZt0geL0fR_X6yw1fM6KmVLaVhc7oCNld9qooJoPNQpdnto&tag=1) 2017 IEEE/ACM 39th International Conference on Software Engineering (ICSE). IEEE, 2017. <strong>Moderator: Jiayi Sun</strong>
 
