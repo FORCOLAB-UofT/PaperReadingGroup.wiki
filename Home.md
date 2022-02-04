@@ -16,6 +16,7 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 
 # Agenda
 ### Feb 11, 2022
+Sung, Chungha, et al. [Towards understanding and fixing upstream merge induced conflicts in divergent forks: An industrial case study](https://chunghasung.org/pub/papers/icse-seip_2020.pdf). Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering: Software Engineering in Practice. 2020 <strong>Moderator: Shurui Zhou</strong>
 
 ### Feb 4, 2022
 Ma, Wanwangying, et al. [How do developers fix cross-project correlated bugs? a case study on the github scientific python ecosystem](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7985678&casa_token=n9m9-PQZoZ0AAAAA:ebZoAS_KhYZd0_pTIwBJOzyMaZt0geL0fR_X6yw1fM6KmVLaVhc7oCNld9qooJoPNQpdnto&tag=1) 2017 IEEE/ACM 39th International Conference on Software Engineering (ICSE). IEEE, 2017. <strong>Moderator: Jiayi Sun</strong>
