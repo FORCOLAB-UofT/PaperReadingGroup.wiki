@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+
+### Feb 18, 2022
+Maltbie, Nicholas, et al. [XAI tools in the public sector: A case study on predicting combined sewer overflows.](https://dl-acm-org.myaccess.library.utoronto.ca/doi/pdf/10.1145/3468264.3468547) Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2021. <strong>Moderator: Enmeng Liu</strong>
+
 ### Feb 11, 2022
 Sung, Chungha, et al. [Towards understanding and fixing upstream merge induced conflicts in divergent forks: An industrial case study](https://chunghasung.org/pub/papers/icse-seip_2020.pdf). Proceedings of the ACM/IEEE 42nd International Conference on Software Engineering: Software Engineering in Practice. 2020 <strong>Moderator: Shurui Zhou</strong>
 
