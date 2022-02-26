@@ -15,6 +15,8 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Mar 4, 2022
+A. Sabetta and M. Bezzi, [A practical approach to the automatic classification of security-relevant commits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8530068&casa_token=BLVVZWTzw1kAAAAA:Hmp8GUFedInYSJSwYvFRDijaHswxWe97yoPO4rXXzK6eOolK3NeSMk_W07qJhtTJtOEZYZnonQ&tag=1), in Proceedings of the 34th IEEE International Conference on Software Maintenance and Evolution (ICSME). IEEE, 2018 <strong>Moderator: Arjun Sridharkumar</strong>
 
 ### Feb 18, 2022
 Maltbie, Nicholas, et al. [XAI tools in the public sector: A case study on predicting combined sewer overflows.](https://dl-acm-org.myaccess.library.utoronto.ca/doi/pdf/10.1145/3468264.3468547) Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2021. <strong>Moderator: Enmeng Liu</strong>
