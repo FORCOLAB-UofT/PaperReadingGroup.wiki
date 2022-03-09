@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Mar 11, 2022
+Liu, Chengwei, et al. [Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem](https://arxiv.org/pdf/2201.03981.pdf). ICSE 2022.<strong>Moderator: Jiayi Sun</strong>
+
 ### Mar 4, 2022
 A. Sabetta and M. Bezzi, [A practical approach to the automatic classification of security-relevant commits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8530068&casa_token=BLVVZWTzw1kAAAAA:Hmp8GUFedInYSJSwYvFRDijaHswxWe97yoPO4rXXzK6eOolK3NeSMk_W07qJhtTJtOEZYZnonQ&tag=1), in Proceedings of the 34th IEEE International Conference on Software Maintenance and Evolution (ICSME). IEEE, 2018 <strong>Moderator: Arjun Sridharkumar</strong>
 
