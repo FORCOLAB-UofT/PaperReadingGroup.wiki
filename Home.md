@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Mar 18, 2022
+Yang, Qian, et al. [Grounding interactive machine learning tool design in how non-experts actually build models](https://dl.acm.org/doi/pdf/10.1145/3196709.3196729?casa_token=nJzYz2bxHHkAAAAA:MyndP6gWbrvs586dLnVPuhw1PdsMMY_VbAP4thgiD_2MTAKpDZe3hW2eH-1iQHkCPlVvDgbbcG64). Proceedings of the 2018 designing interactive systems conference. 2018. <strong>Moderator: Shurui Zhou</strong>
+
+
 ### Mar 11, 2022
 Liu, Chengwei, et al. [Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem](https://arxiv.org/pdf/2201.03981.pdf). ICSE 2022.<strong>Moderator: Jiayi Sun</strong>
 
