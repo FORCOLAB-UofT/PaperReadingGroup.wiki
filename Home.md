@@ -15,6 +15,11 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Mar 25, 2022
+Wang, Dakuo, et al.[Autods: Towards human-centered automation of data science](https://dl.acm.org/doi/pdf/10.1145/3411764.3445526). Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 2021.
+
+
+
 ### Mar 18, 2022
 Yang, Qian, et al. [Grounding interactive machine learning tool design in how non-experts actually build models](https://dl.acm.org/doi/pdf/10.1145/3196709.3196729?casa_token=nJzYz2bxHHkAAAAA:MyndP6gWbrvs586dLnVPuhw1PdsMMY_VbAP4thgiD_2MTAKpDZe3hW2eH-1iQHkCPlVvDgbbcG64). Proceedings of the 2018 designing interactive systems conference. 2018. <strong>Moderator: Shurui Zhou</strong>
 
