@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 7, 2022
+Chopra, Ashish, et al. [@ alex, this fixes# 9": Analysis of Referencing Patterns in Pull Request Discussions](https://dl.acm.org/doi/pdf/10.1145/3479529). Proceedings of the ACM on Human-Computer Interaction 5.CSCW2 (2021): 1-25.
+
 ### April 1, 2022
 Jimenez, Matthieu, et al. [The importance of accounting for real-world labelling when predicting software vulnerabilities](https://dl.acm.org/doi/pdf/10.1145/3338906.3338941). Proceedings of the 2019 27th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE). 2019.<strong>Moderator: Arjun Sridharkumar</strong>
 
