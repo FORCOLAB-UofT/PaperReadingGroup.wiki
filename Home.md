@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 22, 2022
+Nguyen, Giang, et al. [Manas: Mining Software Repositories to Assist AutoML.](https://arxiv.org/pdf/2112.03395.pdf) ICSE2022. <strong>Moderator: Shurui Zhou</strong>
+
 ### April 8, 2022
 Chopra, Ashish, et al. [@ alex, this fixes# 9": Analysis of Referencing Patterns in Pull Request Discussions](https://dl.acm.org/doi/pdf/10.1145/3479529). CSCW(2021): 1-25. <strong>Moderator: Jiayi Sun</strong>
 
