@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 29, 2022
+Suresh, Harini, et al. [Beyond expertise and roles: A framework to characterize the stakeholders of interpretable machine learning and their needs](https://dl.acm.org/doi/abs/10.1145/3411764.3445088). Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 2021. <strong>Moderator: Enmeng Liu</strong>
+
+
 ### April 22, 2022
 Nguyen, Giang, et al. [Manas: Mining Software Repositories to Assist AutoML.](https://arxiv.org/pdf/2112.03395.pdf) ICSE2022. <strong>Moderator: Shurui Zhou</strong>
 
