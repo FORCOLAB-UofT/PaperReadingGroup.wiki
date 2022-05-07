@@ -15,6 +15,11 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### May 13, 2022
+Hanses, Sarah, and Jennifer Wang. [How Do Users Interact with AI Features in the Workplace? Understanding the AI Feature User Journey in Enterprise](https://dl.acm.org/doi/pdf/10.1145/3491101.3503567). CHI Conference on Human Factors in Computing Systems Extended Abstracts. 2022. <strong>Moderator: Shurui Zhou</strong>
+
+
+
 ### May 6, 2022
 Muller, Michael, et al. [How data science workers work with data: Discovery, capture, curation, design, creation](https://dl.acm.org/doi/pdf/10.1145/3290605.3300356). Proceedings of the 2019 CHI conference on human factors in computing systems. 2019. <strong>Moderator: Enmeng Liu</strong>
 
