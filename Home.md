@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### June 3, 2022
+Gote, Christoph, et al. "[Big Data= Big Insights? Operationalising Brooks' Law in a Massive GitHub Data Set](https://arxiv.org/abs/2201.04588)." ICSE (2022).  <strong>Moderator: Jiayi Sun</strong>
+
+
 ### May 20, 2022
 Li, Renee, et al. [Code of Conduct Conversations in Open Source Software Projects on Github](https://dl.acm.org/doi/pdf/10.1145/3449093?casa_token=He2BDpErxNsAAAAA:vfbxHXm6TwxhLDYM3vsWnk0EDjDunBVV31riPYd3J8dkyxe61nEvzUdh6T-ceA5jm0eHdA3yURpa7c4). Proceedings of the ACM on Human-Computer Interaction 5.CSCW1 (2021): 1-31.  <strong>Moderator: Minghao Li</strong>
 
