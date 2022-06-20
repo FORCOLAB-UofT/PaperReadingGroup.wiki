@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### June 24, 2022
+Yan, Jing Nathan, Ziwei Gu, and Jeffrey M. Rzeszotarski. "[Tessera: Discretizing data analysis workflows on a task level](https://dl.acm.org/doi/pdf/10.1145/3411764.3445728)." Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 2021. <strong>Moderator: Enmeng Liu</strong>
+
 ### June 3, 2022
 Gote, Christoph, et al. "[Big Data= Big Insights? Operationalising Brooks' Law in a Massive GitHub Data Set](https://arxiv.org/abs/2201.04588)." ICSE (2022).  <strong>Moderator: Jiayi Sun</strong>
 
