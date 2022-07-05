@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### July 8, 2022
+Reid, David, Mahmoud Jahanshahi, and Audris Mockus. [The Extent of Orphan Vulnerabilities from Code Reuse in Open Source Software.](http://web.eecs.utk.edu/~dreid6/ICSE2022_Orphan.pdf) (ICSE2022). <strong>Moderator:  Arjun Sridharkumar</strong>
+
+
 ### June 24, 2022
 Yan, Jing Nathan, Ziwei Gu, and Jeffrey M. Rzeszotarski. "[Tessera: Discretizing data analysis workflows on a task level](https://dl.acm.org/doi/pdf/10.1145/3411764.3445728)." Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. 2021. <strong>Moderator: Enmeng Liu</strong>
 
