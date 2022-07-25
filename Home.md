@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### July 29, 2022
+North, Kevin J., Anita Sarma, and Myra B. Cohen. "[Understanding git history: A multi-sense view.](https://dl.acm.org/doi/pdf/10.1145/2993283.2993285)" Proceedings of the 8th International Workshop on Social Software Engineering. 2016. <strong>Moderator:  Xinyan He</strong>
+
+
 ### July 22, 2022
 Saha, Ripon K., et al. "[SapientML: Synthesizing Machine Learning Pipelines by Learning from Human-Written Solutions](https://arxiv.org/pdf/2202.10451.pdf)."ICSE2022 [[presentation](https://conf.researchr.org/details/icse-2022/icse-2022-papers/166/SapientML-Synthesizing-Machine-Learning-Pipelines-by-Learning-from-Human-Written-Sol)] <strong>Moderator:  Chan Yang</strong>
 
