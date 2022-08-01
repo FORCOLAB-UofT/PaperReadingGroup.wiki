@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Aug 5, 2022
+Tang, Yiming, et al. "[Automated evolution of feature logging statement levels using Git histories and degree of interes](https://reader.elsevier.com/reader/sd/pii/S0167642321001179?token=88330B1E6A8699CE11A13D2ABF4FE9A8B98D6117549D915EBF4EAED38D7BDB4EBD0BBE8FC957A191F89772982DDBF697&originRegion=us-east-1&originCreation=20220801165817)t." Science of Computer Programming 214 (2022): 102724. <strong>Moderator:  Phil Cuvin</strong>
+
 ### July 29, 2022
 North, Kevin J., Anita Sarma, and Myra B. Cohen. "[Understanding git history: A multi-sense view.](https://dl.acm.org/doi/pdf/10.1145/2993283.2993285)" Proceedings of the 8th International Workshop on Social Software Engineering. 2016. <strong>Moderator:  Xinyan He</strong>
 
