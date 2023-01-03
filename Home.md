@@ -15,6 +15,10 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Jan 9, 2023
+Feng, Zixuan, et al. "[A case study of implicit mentoring, its prevalence, and impact in Apache](https://dl.acm.org/doi/pdf/10.1145/3540250.3549167?casa_token=gETHGAhEz34AAAAA:YHvo1usMswWsL8PjCCT8wg9LjtY0-zhW8hIGfZEiYeBeuT82Bk6uTQwPk3SZQXR0swEqZMKoWvTN708)." ESEC/FSE 2022.  <strong>Moderator: Shurui Zhou</strong>
+
+
 ### Aug 26, 2022
 Vaswani et al. (2017). [Attention is all you need. ](https://arxiv.org/pdf/1706.03762.pdf)Advances in neural information processing systems, 30.  <strong>Moderator: Robert Ren</strong>
 
