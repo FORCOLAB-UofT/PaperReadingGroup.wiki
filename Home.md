@@ -15,9 +15,13 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+
+### Jan 30, 2023
+Liu, Michael Xieyang, et al. "[Crystalline: Lowering the Cost for Developers to Collect and Organize Information for Decision Making](https://dl.acm.org/doi/abs/10.1145/3491102.3501968)." CHI Conference on Human Factors in Computing Systems. 2022.
+
+
 ### Jan 16, 2023
 Zhang, Yuxia, et al. "[How do companies collaborate in open source ecosystems? an empirical study of OpenStack](https://dl.acm.org/doi/pdf/10.1145/3377811.3380376)." ICSE 2020. <strong>Moderator: Jiayi Sun</strong>
-
 
 
 ### Jan 9, 2023
