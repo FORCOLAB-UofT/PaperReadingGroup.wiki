@@ -17,7 +17,7 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 # Agenda
 
 ### Jan 30, 2023
-Liu, Michael Xieyang, et al. "[Crystalline: Lowering the Cost for Developers to Collect and Organize Information for Decision Making](https://dl.acm.org/doi/abs/10.1145/3491102.3501968)." CHI Conference on Human Factors in Computing Systems. 2022.
+Liu, Michael Xieyang, et al. "[Crystalline: Lowering the Cost for Developers to Collect and Organize Information for Decision Making](https://dl.acm.org/doi/abs/10.1145/3491102.3501968)." CHI Conference on Human Factors in Computing Systems. 2022. <strong>Moderator: Enmeng Liu</strong>
 
 
 ### Jan 16, 2023
