@@ -16,6 +16,10 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 
 # Agenda
 
+### Feb 6, 2023
+Pan, Shengyi, et al. "[Automated unearthing of dangerous issue reports](https://dl.acm.org/doi/10.1145/3540250.3549156)." Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. <strong>Moderator: Arjun Sridharkumar
+
+
 ### Jan 30, 2023
 Liu, Michael Xieyang, et al. "[Crystalline: Lowering the Cost for Developers to Collect and Organize Information for Decision Making](https://dl.acm.org/doi/abs/10.1145/3491102.3501968)." CHI Conference on Human Factors in Computing Systems. 2022. <strong>Moderator: Enmeng Liu</strong>
 
