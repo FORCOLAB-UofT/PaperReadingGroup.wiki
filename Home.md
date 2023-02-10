@@ -16,6 +16,10 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 
 # Agenda
 
+### Feb 20, 2023
+Amershi, Saleema, et al. "[Software engineering for machine learning: A case study](https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00042)." 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 2019. <strong>Moderator: Rohith Pudari
+
+
 ### Feb 6, 2023
 Pan, Shengyi, et al. "[Automated unearthing of dangerous issue reports](https://dl.acm.org/doi/10.1145/3540250.3549156)." Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. <strong>Moderator: Arjun Sridharkumar
 
