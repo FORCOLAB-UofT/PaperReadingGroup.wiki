@@ -16,7 +16,10 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 
 # Agenda
 
-### Feb 20, 2023
+### Mar 7, 2023
+Chen, Xinyun, et al. "[Spreadsheetcoder: Formula prediction from semi-structured context](https://proceedings.mlr.press/v139/chen21m.html)." International Conference on Machine Learning. PMLR, 2021. <strong>Moderator: Jiayi Sun
+
+### Feb 27, 2023
 Amershi, Saleema, et al. "[Software engineering for machine learning: A case study](https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00042)." 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 2019. <strong>Moderator: Rohith Pudari
 
 
