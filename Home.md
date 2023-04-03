@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 3, 2023
+Nathaniel Weinman, Steven M. Drucker, Titus Barik, and Robert DeLine. 2021. [Fork It: Supporting Stateful Alternatives in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3411764.3445527). In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21). <strong>Moderator: Enmeng Liu</strong>
+
 
 ### Mar 7, 2023
 Chen, Xinyun, et al. "[Spreadsheetcoder: Formula prediction from semi-structured context](https://proceedings.mlr.press/v139/chen21m.html)." International Conference on Machine Learning. PMLR, 2021. <strong>Moderator: Jiayi Sun
