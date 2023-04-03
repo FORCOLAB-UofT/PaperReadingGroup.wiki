@@ -18,6 +18,8 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 ### April 3, 2023
 Nathaniel Weinman, Steven M. Drucker, Titus Barik, and Robert DeLine. 2021. [Fork It: Supporting Stateful Alternatives in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3411764.3445527). In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21). <strong>Moderator: Enmeng Liu</strong>
 
+### Mar 27, 2023
+Sun, Jiamou, et al. “[Task-oriented api usage examples prompting powered by programming task knowledge graph.](https://arxiv.org/pdf/2006.07058.pdf)” 2021 IEEE International Conference on Software Maintenance and Evolution (ICSME). IEEE, 2021. <strong>Moderator: Shurui Zhou</strong>
 
 ### Mar 7, 2023
 Chen, Xinyun, et al. "[Spreadsheetcoder: Formula prediction from semi-structured context](https://proceedings.mlr.press/v139/chen21m.html)." International Conference on Machine Learning. PMLR, 2021. <strong>Moderator: Jiayi Sun
