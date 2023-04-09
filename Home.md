@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 10, 2023
+Lingfeng Bao, Xin Xia, Ahmed E. Hassan, and Xiaohu Yang. 2022. [V-SZZ: automatic identification of version ranges affected by CVE vulnerabilities](https://dl.acm.org/doi/10.1145/3510003.3510113). In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). <strong>Moderator: Arjun Sridharkumar
+
 ### April 3, 2023
 Nathaniel Weinman, Steven M. Drucker, Titus Barik, and Robert DeLine. 2021. [Fork It: Supporting Stateful Alternatives in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3411764.3445527). In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21). <strong>Moderator: Enmeng Liu</strong>
 
