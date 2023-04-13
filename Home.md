@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 17, 2023
+M. Wei, N. S. Harzevili, Y. Huang, J. Wang and S. Wang, "[CLEAR: Contrastive Learning for API Recommendation](https://ieeexplore.ieee.org/document/9793955)," 2022 IEEE/ACM 44th International Conference on Software Engineering (ICSE), Pittsburgh, PA, USA, 2022, pp. 376-387. <strong>Moderator: Rohith Pudari
+
 ### April 10, 2023
 Lingfeng Bao, Xin Xia, Ahmed E. Hassan, and Xiaohu Yang. 2022. [V-SZZ: automatic identification of version ranges affected by CVE vulnerabilities](https://dl.acm.org/doi/10.1145/3510003.3510113). In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). <strong>Moderator: Arjun Sridharkumar
 
