@@ -15,6 +15,15 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### August 14, 2023
+Miryung Kim, Thomas Zimmermann, and Nachiappan Nagappan. 2012. [A field study of refactoring challenges and benefits](https://dl.acm.org/doi/10.1145/2393596.2393655). In Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE '12). Association for Computing Machinery, New York, NY, USA, Article 50, 1–11. <strong>Moderator: Rohith Pudari
+
+### June 26, 2023
+Srishti Palani, David Ledo, George Fitzmaurice, and Fraser Anderson. 2022. ”[I don’t want to feel like I’m working in a 1960s factory](https://dl.acm.org/doi/10.1145/3491102.3501933)”: The Practitioner Perspective on Creativity Support Tool Adoption. In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (CHI '22). <strong>Moderator: Kathy Cheng
+
+### June 5, 2023
+Xin Tan, Kai Gao, Minghui Zhou, and Li Zhang. 2022. “[An exploratory study of deep learning supply chain](https://dl.acm.org/doi/10.1145/3510003.3510199)”. In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). Association for Computing Machinery, New York, NY, USA, 86–98. <strong>Moderator: Jiayi Sun
+
 ### April 17, 2023
 M. Wei, N. S. Harzevili, Y. Huang, J. Wang and S. Wang, "[CLEAR: Contrastive Learning for API Recommendation](https://ieeexplore.ieee.org/document/9793955)," 2022 IEEE/ACM 44th International Conference on Software Engineering (ICSE), Pittsburgh, PA, USA, 2022, pp. 376-387. <strong>Moderator: Rohith Pudari
 
