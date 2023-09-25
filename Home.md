@@ -15,6 +15,9 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Sep 25, 2023
+Wang et al. Can Machine Learning Pipelines Be Better Configured? The ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE) 2023. [accepted paper list for FSE2023] <strong>Moderator: Shurui Zhou</strong>
+
 ### August 21, 2023
 Jinglin Peng, Weiyuan Wu, Brandon Lockhart, Song Bian, Jing Nathan Yan, Linghao Xu, Zhixuan Chi, Jeffrey M. Rzeszotarski, and Jiannan Wang. 2021. [DataPrep.EDA: Task-Centric Exploratory Data Analysis for Statistical Modeling in Python.](https://doi.org/10.1145/3448016.3457330) In Proceedings of the 2021 International Conference on Management of Data (SIGMOD '21). Association for Computing Machinery, New York, NY, USA, 2271–2280. <strong>Moderator: Yuhang Yan
 
