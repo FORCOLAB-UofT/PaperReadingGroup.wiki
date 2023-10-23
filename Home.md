@@ -16,10 +16,10 @@ Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-s
 
 # Agenda
 ### Oct 23, 2023
-Ángel Alexander Cabrera, Marco Tulio Ribeiro, Bongshin Lee, Robert Deline, Adam Perer, and Steven M. Drucker. 2023. ["What Did My AI Learn? How Data Scientists Make Sense of Model Behavior."](https://dl.acm.org/doi/pdf/10.1145/3542921) ACM Trans. Comput.-Hum. Interact. 30, 1, Article 1 (February 2023), 27 pages. <strong>Moderator: Sepehr </strong>
+Ángel Alexander Cabrera, Marco Tulio Ribeiro, Bongshin Lee, Robert Deline, Adam Perer, and Steven M. Drucker. 2023. ["What Did My AI Learn? How Data Scientists Make Sense of Model Behavior."](https://dl.acm.org/doi/pdf/10.1145/3542921) ACM Trans. Comput.-Hum. Interact. 30, 1, Article 1 (February 2023), 27 pages. <strong>Moderator: Sepehr Hosseini Khorasgani </strong>
 
 ### Oct 2, 2023
-Alexopoulos, Nikolaos, Manuel Brack, Jan Philipp Wagner, Tim Grube, and Max Mühlhäuser. "[How Long Do Vulnerabilities Live in the Code? A Large-Scale Empirical Measurement Study on FOSS Vulnerability Lifetimes](https://www.usenix.org/conference/usenixsecurity22/presentation/alexopoulos)." In 31st USENIX Security Symposium (USENIX Security 22), pp. 359-376. 2022. <strong>Moderator: Arjun</strong>
+Alexopoulos, Nikolaos, Manuel Brack, Jan Philipp Wagner, Tim Grube, and Max Mühlhäuser. "[How Long Do Vulnerabilities Live in the Code? A Large-Scale Empirical Measurement Study on FOSS Vulnerability Lifetimes](https://www.usenix.org/conference/usenixsecurity22/presentation/alexopoulos)." In 31st USENIX Security Symposium (USENIX Security 22), pp. 359-376. 2022. <strong>Moderator: Arjun Sridharkumar</strong>
 
 ### Sep 25, 2023
 Wang et al. Can Machine Learning Pipelines Be Better Configured? The ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE) 2023. [accepted paper list for FSE2023] <strong>Moderator: Shurui Zhou</strong>
