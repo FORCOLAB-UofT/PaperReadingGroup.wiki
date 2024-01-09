@@ -15,6 +15,18 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Dec 11, 2023
+Felipe Fronchetti, David C. Shepherd, Igor Wiese, Christoph Treude, Marco Aurélio Gerosa, and Igor Steinmacher. 2023. "Do CONTRIBUTING Files Provide Information about OSS Newcomers’ Onboarding Barriers?" In Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2023). Association for Computing Machinery, New York, NY, USA, 16–28. <strong>Moderator: Shurui Zhou</strong>
+
+### Nov 20, 2023
+A. M. Eilertsen and G. C. Murphy, "The Usability (or Not) of Refactoring Tools," 2021 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Honolulu, HI, USA, 2021, pp. 237-248, doi: 10.1109/SANER50967.2021.00030. <strong>Moderator: Rohith Pudari
+
+### Nov 13, 2023
+Lora Oehlberg, Wesley Willett, and Wendy E. Mackay. 2015. Patterns of Physical Design Remixing in Online Maker Communities. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems (CHI '15). Association for Computing Machinery, New York, NY, USA, 639–648. <strong>Moderator: Kathy Cheng
+
+### Oct 30, 2023
+Yuxia Zhang, Klaas-Jan Stol, Hui Liu, and Minghui Zhou. 2022. "Corporate dominance in open source ecosystems: a case study of OpenStack". In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2022). Association for Computing Machinery, New York, NY, USA, 1048–1060.  <strong>Moderator: Jiayi Sun
+
 ### Oct 23, 2023
 Ángel Alexander Cabrera, Marco Tulio Ribeiro, Bongshin Lee, Robert Deline, Adam Perer, and Steven M. Drucker. 2023. ["What Did My AI Learn? How Data Scientists Make Sense of Model Behavior."](https://dl.acm.org/doi/pdf/10.1145/3542921) ACM Trans. Comput.-Hum. Interact. 30, 1, Article 1 (February 2023), 27 pages. <strong>Moderator: Sepehr Hosseini Khorasgani </strong>
 
