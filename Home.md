@@ -15,17 +15,27 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### Feb 12, 2024
+James Ivers, Robert L. Nord, Ipek Ozkaya, Chris Seifried, Christopher S. Timperley, and Marouane Kessentini. 2022. [Industry experiences with large-scale refactoring](https://doi-org.myaccess.library.utoronto.ca/10.1145/3540250.3558954). In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2022). Association for Computing Machinery, New York, NY, USA, 1544–1554.
+ <strong>Moderator: Rohith Pudari</strong>
+
+### Jan 29, 2024
+Fang, Hongbo, James Herbsleb, and Bogdan Vasilescu. "[Novelty Begets Popularity, But Curbs Participation - A Macroscopic View of the Python Open-Source Ecosystem](https://cmustrudel.github.io/papers/fang2024innovation.pdf)."  ICSE 2024. <strong>Moderator: Jiayi Sun </strong>
+
+### Jan 22, 2024
+Li, Xingjun, Yizhi Zhang, Justin Leung, Chengnian Sun, and Jian Zhao. "[EDAssistant: Supporting Exploratory Data Analysis in Computational Notebooks with In Situ Code Search and Recommendation.](https://dl.acm.org/doi/10.1145/3545995)" ACM Transactions on Interactive Intelligent Systems 13, no. 1 (2023): 1-27. <strong>Moderator: Sepehr Hosseini Khorasgani </strong>
+
 ### Dec 11, 2023
 Felipe Fronchetti, David C. Shepherd, Igor Wiese, Christoph Treude, Marco Aurélio Gerosa, and Igor Steinmacher. 2023. "Do CONTRIBUTING Files Provide Information about OSS Newcomers’ Onboarding Barriers?" In Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2023). Association for Computing Machinery, New York, NY, USA, 16–28. <strong>Moderator: Shurui Zhou</strong>
 
 ### Nov 20, 2023
-A. M. Eilertsen and G. C. Murphy, "The Usability (or Not) of Refactoring Tools," 2021 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Honolulu, HI, USA, 2021, pp. 237-248, doi: 10.1109/SANER50967.2021.00030. <strong>Moderator: Rohith Pudari
+A. M. Eilertsen and G. C. Murphy, "The Usability (or Not) of Refactoring Tools," 2021 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Honolulu, HI, USA, 2021, pp. 237-248, doi: 10.1109/SANER50967.2021.00030. <strong>Moderator: Rohith Pudari</strong>
 
 ### Nov 13, 2023
-Lora Oehlberg, Wesley Willett, and Wendy E. Mackay. 2015. Patterns of Physical Design Remixing in Online Maker Communities. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems (CHI '15). Association for Computing Machinery, New York, NY, USA, 639–648. <strong>Moderator: Kathy Cheng
+Lora Oehlberg, Wesley Willett, and Wendy E. Mackay. 2015. Patterns of Physical Design Remixing in Online Maker Communities. In Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems (CHI '15). Association for Computing Machinery, New York, NY, USA, 639–648. <strong>Moderator: Kathy Cheng</strong>
 
 ### Oct 30, 2023
-Yuxia Zhang, Klaas-Jan Stol, Hui Liu, and Minghui Zhou. 2022. "Corporate dominance in open source ecosystems: a case study of OpenStack". In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2022). Association for Computing Machinery, New York, NY, USA, 1048–1060.  <strong>Moderator: Jiayi Sun
+Yuxia Zhang, Klaas-Jan Stol, Hui Liu, and Minghui Zhou. 2022. "Corporate dominance in open source ecosystems: a case study of OpenStack". In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2022). Association for Computing Machinery, New York, NY, USA, 1048–1060.  <strong>Moderator: Jiayi Sun</strong>
 
 ### Oct 23, 2023
 Ángel Alexander Cabrera, Marco Tulio Ribeiro, Bongshin Lee, Robert Deline, Adam Perer, and Steven M. Drucker. 2023. ["What Did My AI Learn? How Data Scientists Make Sense of Model Behavior."](https://dl.acm.org/doi/pdf/10.1145/3542921) ACM Trans. Comput.-Hum. Interact. 30, 1, Article 1 (February 2023), 27 pages. <strong>Moderator: Sepehr Hosseini Khorasgani </strong>
@@ -37,22 +47,22 @@ Alexopoulos, Nikolaos, Manuel Brack, Jan Philipp Wagner, Tim Grube, and Max Müh
 Wang et al. Can Machine Learning Pipelines Be Better Configured? The ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE) 2023. [accepted paper list for FSE2023] <strong>Moderator: Shurui Zhou</strong>
 
 ### August 21, 2023
-Jinglin Peng, Weiyuan Wu, Brandon Lockhart, Song Bian, Jing Nathan Yan, Linghao Xu, Zhixuan Chi, Jeffrey M. Rzeszotarski, and Jiannan Wang. 2021. [DataPrep.EDA: Task-Centric Exploratory Data Analysis for Statistical Modeling in Python.](https://doi.org/10.1145/3448016.3457330) In Proceedings of the 2021 International Conference on Management of Data (SIGMOD '21). Association for Computing Machinery, New York, NY, USA, 2271–2280. <strong>Moderator: Yuhang Yan
+Jinglin Peng, Weiyuan Wu, Brandon Lockhart, Song Bian, Jing Nathan Yan, Linghao Xu, Zhixuan Chi, Jeffrey M. Rzeszotarski, and Jiannan Wang. 2021. [DataPrep.EDA: Task-Centric Exploratory Data Analysis for Statistical Modeling in Python.](https://doi.org/10.1145/3448016.3457330) In Proceedings of the 2021 International Conference on Management of Data (SIGMOD '21). Association for Computing Machinery, New York, NY, USA, 2271–2280. <strong>Moderator: Yuhang Yan</strong>
 
 ### August 14, 2023
-Miryung Kim, Thomas Zimmermann, and Nachiappan Nagappan. 2012. [A field study of refactoring challenges and benefits](https://dl.acm.org/doi/10.1145/2393596.2393655). In Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE '12). Association for Computing Machinery, New York, NY, USA, Article 50, 1–11. <strong>Moderator: Rohith Pudari
+Miryung Kim, Thomas Zimmermann, and Nachiappan Nagappan. 2012. [A field study of refactoring challenges and benefits](https://dl.acm.org/doi/10.1145/2393596.2393655). In Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE '12). Association for Computing Machinery, New York, NY, USA, Article 50, 1–11. <strong>Moderator: Rohith Pudari</strong>
 
 ### June 26, 2023
-Srishti Palani, David Ledo, George Fitzmaurice, and Fraser Anderson. 2022. ”[I don’t want to feel like I’m working in a 1960s factory](https://dl.acm.org/doi/10.1145/3491102.3501933)”: The Practitioner Perspective on Creativity Support Tool Adoption. In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (CHI '22). <strong>Moderator: Kathy Cheng
+Srishti Palani, David Ledo, George Fitzmaurice, and Fraser Anderson. 2022. ”[I don’t want to feel like I’m working in a 1960s factory](https://dl.acm.org/doi/10.1145/3491102.3501933)”: The Practitioner Perspective on Creativity Support Tool Adoption. In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (CHI '22). <strong>Moderator: Kathy Cheng</strong>
 
 ### June 5, 2023
-Xin Tan, Kai Gao, Minghui Zhou, and Li Zhang. 2022. “[An exploratory study of deep learning supply chain](https://dl.acm.org/doi/10.1145/3510003.3510199)”. In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). Association for Computing Machinery, New York, NY, USA, 86–98. <strong>Moderator: Jiayi Sun
+Xin Tan, Kai Gao, Minghui Zhou, and Li Zhang. 2022. “[An exploratory study of deep learning supply chain](https://dl.acm.org/doi/10.1145/3510003.3510199)”. In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). Association for Computing Machinery, New York, NY, USA, 86–98. <strong>Moderator: Jiayi Sun</strong>
 
 ### April 17, 2023
-M. Wei, N. S. Harzevili, Y. Huang, J. Wang and S. Wang, "[CLEAR: Contrastive Learning for API Recommendation](https://ieeexplore.ieee.org/document/9793955)," 2022 IEEE/ACM 44th International Conference on Software Engineering (ICSE), Pittsburgh, PA, USA, 2022, pp. 376-387. <strong>Moderator: Rohith Pudari
+M. Wei, N. S. Harzevili, Y. Huang, J. Wang and S. Wang, "[CLEAR: Contrastive Learning for API Recommendation](https://ieeexplore.ieee.org/document/9793955)," 2022 IEEE/ACM 44th International Conference on Software Engineering (ICSE), Pittsburgh, PA, USA, 2022, pp. 376-387. <strong>Moderator: Rohith Pudari</strong>
 
 ### April 10, 2023
-Lingfeng Bao, Xin Xia, Ahmed E. Hassan, and Xiaohu Yang. 2022. [V-SZZ: automatic identification of version ranges affected by CVE vulnerabilities](https://dl.acm.org/doi/10.1145/3510003.3510113). In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). <strong>Moderator: Arjun Sridharkumar
+Lingfeng Bao, Xin Xia, Ahmed E. Hassan, and Xiaohu Yang. 2022. [V-SZZ: automatic identification of version ranges affected by CVE vulnerabilities](https://dl.acm.org/doi/10.1145/3510003.3510113). In Proceedings of the 44th International Conference on Software Engineering (ICSE '22). <strong>Moderator: Arjun Sridharkumar</strong>
 
 ### April 3, 2023
 Nathaniel Weinman, Steven M. Drucker, Titus Barik, and Robert DeLine. 2021. [Fork It: Supporting Stateful Alternatives in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3411764.3445527). In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21). <strong>Moderator: Enmeng Liu</strong>
@@ -61,14 +71,14 @@ Nathaniel Weinman, Steven M. Drucker, Titus Barik, and Robert DeLine. 2021. [For
 Sun, Jiamou, et al. “[Task-oriented api usage examples prompting powered by programming task knowledge graph.](https://arxiv.org/pdf/2006.07058.pdf)” 2021 IEEE International Conference on Software Maintenance and Evolution (ICSME). IEEE, 2021. <strong>Moderator: Shurui Zhou</strong>
 
 ### Mar 7, 2023
-Chen, Xinyun, et al. "[Spreadsheetcoder: Formula prediction from semi-structured context](https://proceedings.mlr.press/v139/chen21m.html)." International Conference on Machine Learning. PMLR, 2021. <strong>Moderator: Jiayi Sun
+Chen, Xinyun, et al. "[Spreadsheetcoder: Formula prediction from semi-structured context](https://proceedings.mlr.press/v139/chen21m.html)." International Conference on Machine Learning. PMLR, 2021. <strong>Moderator: Jiayi Sun</strong>
 
 ### Feb 27, 2023
-Amershi, Saleema, et al. "[Software engineering for machine learning: A case study](https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00042)." 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 2019. <strong>Moderator: Rohith Pudari
+Amershi, Saleema, et al. "[Software engineering for machine learning: A case study](https://dl.acm.org/doi/10.1109/ICSE-SEIP.2019.00042)." 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 2019. <strong>Moderator: Rohith Pudari</strong>
 
 
 ### Feb 6, 2023
-Pan, Shengyi, et al. "[Automated unearthing of dangerous issue reports](https://dl.acm.org/doi/10.1145/3540250.3549156)." Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. <strong>Moderator: Arjun Sridharkumar
+Pan, Shengyi, et al. "[Automated unearthing of dangerous issue reports](https://dl.acm.org/doi/10.1145/3540250.3549156)." Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. <strong>Moderator: Arjun Sridharkumar</strong>
 
 
 ### Jan 30, 2023
