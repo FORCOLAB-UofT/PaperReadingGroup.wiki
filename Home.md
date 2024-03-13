@@ -35,7 +35,7 @@ Fang, Hongbo, James Herbsleb, and Bogdan Vasilescu. "[Novelty Begets Popularity,
 Li, Xingjun, Yizhi Zhang, Justin Leung, Chengnian Sun, and Jian Zhao. "[EDAssistant: Supporting Exploratory Data Analysis in Computational Notebooks with In Situ Code Search and Recommendation.](https://dl.acm.org/doi/10.1145/3545995)" ACM Transactions on Interactive Intelligent Systems 13, no. 1 (2023): 1-27. <strong>Moderator: Sepehr Hosseini Khorasgani </strong>
 
 ### Dec 11, 2023
-Felipe Fronchetti, David C. Shepherd, Igor Wiese, Christoph Treude, Marco Aurélio Gerosa, and Igor Steinmacher. 2023. "Do CONTRIBUTING Files Provide Information about OSS Newcomers’ Onboarding Barriers?" In Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2023). Association for Computing Machinery, New York, NY, USA, 16–28. <strong>Moderator: Shurui Zhou</strong>
+Felipe Fronchetti, David C. Shepherd, Igor Wiese, Christoph Treude, Marco Aurélio Gerosa, and Igor Steinmacher. 2023. "[Do CONTRIBUTING Files Provide Information about OSS Newcomers’ Onboarding Barriers?](https://dl-acm-org.myaccess.library.utoronto.ca/doi/10.1145/3611643.3616288)" In Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2023). Association for Computing Machinery, New York, NY, USA, 16–28. <strong>Moderator: Shurui Zhou</strong>
 
 ### Nov 20, 2023
 A. M. Eilertsen and G. C. Murphy, "The Usability (or Not) of Refactoring Tools," 2021 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Honolulu, HI, USA, 2021, pp. 237-248, doi: 10.1109/SANER50967.2021.00030. <strong>Moderator: Rohith Pudari</strong>
