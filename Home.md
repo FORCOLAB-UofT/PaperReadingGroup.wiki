@@ -15,6 +15,15 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### March 11, 2024
+Choudhuri, R., Liu, D., Steinmacher, I., Gerosa, M., & Sarma, A. (2023). [How Far Are We? The Triumphs and Trials of Generative AI in Learning Software Engineering](https://arxiv.org/pdf/2312.11719.pdf). arXiv preprint arXiv:2312.11719. Accepted for ICSE2024  <strong>Moderator: Shurui Zhou</strong>
+
+### March 4, 2024
+Hancheng Cao, Chia-Jung Lee, Shamsi Iqbal, Mary Czerwinski, Priscilla N Y Wong, Sean Rintel, Brent Hecht, Jaime Teevan, and Longqi Yang. 2021. [Large Scale Analysis of Multitasking Behavior During Remote Meetings.](https://doi-org.myaccess.library.utoronto.ca/10.1145/3411764.3445243) In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (CHI '21). Association for Computing Machinery, New York, NY, USA, Article 448, 1–13. <strong>Moderator: Kathy Cheng</strong>
+
+### Feb 26, 2024
+J.D. Zamfirescu-Pereira, Richmond Y. Wong, Bjoern Hartmann, and Qian Yang. 2023. [Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts.](https://doi-org.myaccess.library.utoronto.ca/10.1145/3544548.3581388) In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI '23). Association for Computing Machinery, New York, NY, USA, Article 437, 1–21.  <strong>Moderator: Jiessie </strong>
+
 ### Feb 12, 2024
 James Ivers, Robert L. Nord, Ipek Ozkaya, Chris Seifried, Christopher S. Timperley, and Marouane Kessentini. 2022. [Industry experiences with large-scale refactoring](https://doi-org.myaccess.library.utoronto.ca/10.1145/3540250.3558954). In Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2022). Association for Computing Machinery, New York, NY, USA, 1544–1554.
  <strong>Moderator: Rohith Pudari</strong>
