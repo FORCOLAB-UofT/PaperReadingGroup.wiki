@@ -15,6 +15,12 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### April 1, 2024
+Fang, Hongbo, James Herbsleb, and Bogdan Vasilescu. "[Matching Skills, Past Collaboration, and Limited Competition: Modeling When Open-Source Projects Attract Contributors](https://dl.acm.org/doi/pdf/10.1145/3611643.3616282)." Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2023. <strong>Moderator: Jiayi Sun </strong>
+
+### March 25, 2024
+Wang, Zijie J., Katie Dai, and W. Keith Edwards. “[Stickyland: Breaking the linear presentation of computational notebooks](https://dl.acm.org/doi/pdf/10.1145/3491101.3519653).” CHI Conference on Human Factors in Computing Systems Extended Abstracts. 2022.<strong>Moderator: Sepehr Hosseini Khorasgani </strong>
+
 ### March 11, 2024
 Choudhuri, R., Liu, D., Steinmacher, I., Gerosa, M., & Sarma, A. (2023). [How Far Are We? The Triumphs and Trials of Generative AI in Learning Software Engineering](https://arxiv.org/pdf/2312.11719.pdf). arXiv preprint arXiv:2312.11719. Accepted for ICSE2024  <strong>Moderator: Shurui Zhou</strong>
 
