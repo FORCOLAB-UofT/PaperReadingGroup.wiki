@@ -15,6 +15,12 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 Here is one blogpost about [How to Read Academic Papers](https://medium.com/ai-saturdays/how-to-read-academic-papers-without-freaking-out-3f7ef43a070f).
 
 # Agenda
+### May 21, 2024
+Qi Guo, Junming Cao, Xiaofei Xie, Shangqing Liu, Xiaohong Li, Bihuan Chen, and Xin Peng. 2024. [Exploring the Potential of ChatGPT in Automated Code Refinement: An Empirical Study](https://doi-org.myaccess.library.utoronto.ca/10.1145/3597503.3623306). In Proceedings of the IEEE/ACM 46th International Conference on Software Engineering (ICSE '24). Association for Computing Machinery, New York, NY, USA, Article 34, 1–13.  <strong>Moderator: Rohith Pudari</strong>
+
+### May 14, 2024
+Pertseva, Elizaveta, et al. "[A Theory of Scientific Programming Efficacy.](https://cseweb.ucsd.edu/~mcoblenz/assets/pdf/Scientific_Computing__ICSE_2024.pdf)" Proceedings of the IEEE/ACM 46th International Conference on Software Engineering. 2024.  <strong>Moderator: Jiessie Tie </strong>
+
 ### April 1, 2024
 Fang, Hongbo, James Herbsleb, and Bogdan Vasilescu. "[Matching Skills, Past Collaboration, and Limited Competition: Modeling When Open-Source Projects Attract Contributors](https://dl.acm.org/doi/pdf/10.1145/3611643.3616282)." Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2023. <strong>Moderator: Jiayi Sun </strong>
 
